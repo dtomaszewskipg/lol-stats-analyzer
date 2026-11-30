@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# virtual environment
+.venv/
+venv/
+
+# secrets (Riot API key)
+.env
+
+# local database
+*.db
+
+# editor
+.vscode/
